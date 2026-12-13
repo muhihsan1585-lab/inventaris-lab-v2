@@ -19,7 +19,7 @@ $menus = [
         'label' => 'Data Inventaris',
         'icon' => 'package',
         'url' => '/admin/barang/index.php',
-        'ready' => false
+        'ready' => true
     ],
 
     [

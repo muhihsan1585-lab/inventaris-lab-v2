@@ -1285,3 +1285,211 @@ body.sidebar-collapsed .main-content {
     }
 
 }
+
+/* ========================================
+   FOTO BARANG
+======================================== */
+
+.foto-barang {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Tampilan jika tidak ada foto */
+.foto-kosong {
+    width: 55px;
+    height: 55px;
+    background: #f1f5f9;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #94a3b8;
+}
+
+.foto-kosong svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* ========================================
+   STATUS KONDISI BARANG
+======================================== */
+
+.kondisi {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Kondisi baik */
+.kondisi.baik {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* Kondisi rusak ringan */
+.kondisi.ringan {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/* Kondisi rusak berat */
+.kondisi.berat {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* ========================================
+   TOMBOL DETAIL BARANG
+======================================== */
+
+.btn-detail {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.btn-detail:hover {
+    background: #475569;
+    color: white;
+}
+
+/* ========================================
+   INPUT FOTO BARANG
+======================================== */
+
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.form-group input[type="file"]::file-selector-button {
+    background: #eff6ff;
+    color: #2563eb;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    margin-right: 12px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+    background: #dbeafe;
+}
+
+/* ========================================
+   FOTO PADA HALAMAN EDIT BARANG
+======================================== */
+
+.foto-edit {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    padding: 8px;
+}
+
+/* ========================================
+   HALAMAN DETAIL BARANG
+======================================== */
+
+.detail-barang {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    padding: 25px;
+}
+
+/* Foto barang */
+.detail-foto {
+    min-height: 300px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.detail-foto img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Jika tidak ada foto */
+.detail-foto-kosong {
+    text-align: center;
+    color: #94a3b8;
+}
+
+.detail-foto-kosong svg {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 10px;
+}
+
+/* Informasi barang */
+.detail-info h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    padding: 16px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-item > span:first-child {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.detail-item strong {
+    font-size: 14px;
+}
+
+.detail-actions {
+    margin-top: 25px;
+}
+
+/* Tampilan pada HP */
+@media (max-width: 768px) {
+
+    .detail-barang {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .detail-foto {
+        min-height: 220px;
+    }
+
+}
