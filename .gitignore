@@ -1,0 +1,24 @@
+# Konfigurasi database lokal
+/config/koneksi.php
+
+# Environment dan informasi rahasia
+.env
+.env.*
+
+# File hasil upload pengguna
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# Backup database
+/backups/
+*.sql
+
+# Konfigurasi editor
+.vscode/
+.idea/
+
+# File sementara dan log
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
