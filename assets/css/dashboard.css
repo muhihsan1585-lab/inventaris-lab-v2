@@ -776,3 +776,512 @@ body.sidebar-collapsed .main-content {
     }
 
 }
+/* ========================================
+   17. TOMBOL UTAMA CRUD
+======================================== */
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+/* Ukuran icon tombol */
+.btn-primary svg,
+.btn-secondary svg,
+.btn-danger svg {
+    width: 17px;
+    height: 17px;
+}
+
+/* Tombol utama */
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Tombol sekunder */
+.btn-secondary {
+    background: white;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.btn-secondary:hover {
+    background: #f8fafc;
+}
+
+/* Tombol berbahaya */
+.btn-danger {
+    background: #dc2626;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+
+/* ========================================
+   18. TOMBOL AKSI BERBENTUK ICON
+======================================== */
+
+/* Mengatur posisi tombol edit dan hapus */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+/* Desain dasar tombol icon */
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Ukuran icon */
+.btn-icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+/* Tombol edit */
+.btn-edit {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-edit:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* Tombol hapus */
+.btn-delete {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* Tombol yang tidak dapat digunakan */
+.btn-icon:disabled {
+    background: #f1f5f9;
+    color: #cbd5e1;
+    cursor: not-allowed;
+}
+
+/* Efek ketika tombol ditekan */
+.btn-icon:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+
+/* ========================================
+   19. FITUR PENCARIAN
+======================================== */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-box > svg {
+    position: absolute;
+    left: 12px;
+
+    width: 17px;
+    height: 17px;
+
+    color: var(--muted);
+}
+
+.search-box input {
+    width: 230px;
+    height: 40px;
+
+    padding: 0 35px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    outline: none;
+    color: var(--text);
+    font-size: 13px;
+
+    transition: 0.2s ease;
+}
+
+.search-box input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.search-clear {
+    position: absolute;
+    right: 10px;
+
+    display: flex;
+    align-items: center;
+
+    color: var(--muted);
+}
+
+.search-clear svg {
+    width: 15px;
+    height: 15px;
+}
+
+
+/* ========================================
+   20. INFORMASI KATEGORI
+======================================== */
+
+.category-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: #ede9fe;
+    color: #7c3aed;
+
+    border-radius: 9px;
+    flex-shrink: 0;
+}
+
+.category-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.category-info strong {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.count-label {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    background: #f1f5f9;
+    color: #475569;
+
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   21. FORMULIR CRUD
+======================================== */
+
+.form-panel {
+    max-width: 750px;
+}
+
+.form-panel .panel-header {
+    border-bottom: 1px solid var(--border);
+}
+
+.crud-form {
+    padding: 25px;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Tanda input wajib */
+.required {
+    color: #dc2626;
+}
+
+/* Desain input, select, dan textarea */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    color: var(--text);
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Teks bantuan input */
+.form-help {
+    display: block;
+    margin-top: 8px;
+
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Bagian tombol formulir */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+}
+
+
+/* ========================================
+   22. NOTIFIKASI
+======================================== */
+
+.notification {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 18px;
+    margin-bottom: 20px;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.notification > svg {
+    width: 21px;
+    height: 21px;
+}
+
+/* Notifikasi berhasil */
+.notification.success {
+    background: #f0fdf4;
+    color: #15803d;
+    border-color: #bbf7d0;
+}
+
+/* Notifikasi gagal */
+.notification.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+/* Tombol menutup notifikasi */
+.notification-close {
+    display: flex;
+    align-items: center;
+
+    margin-left: auto;
+
+    background: transparent;
+    border: none;
+    color: inherit;
+}
+
+.notification-close svg {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* ========================================
+   23. MODAL KONFIRMASI HAPUS
+======================================== */
+
+.modal {
+    position: fixed;
+    inset: 0;
+
+    width: min(420px, calc(100% - 32px));
+
+    margin: auto;
+    padding: 30px;
+
+    background: white;
+    border: none;
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.15);
+}
+
+/* Latar belakang modal */
+.modal::backdrop {
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+/* Icon utama modal */
+.modal-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+}
+
+.modal-icon.danger {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.modal-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.modal h3 {
+    font-size: 21px;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.modal p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Tombol modal */
+.modal-actions {
+    display: flex;
+    gap: 10px;
+
+    margin-top: 24px;
+}
+
+.modal-actions button {
+    flex: 1;
+}
+
+
+/* ========================================
+   24. RESPONSIVE HALAMAN CRUD
+======================================== */
+
+@media (max-width: 768px) {
+
+    .table-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .search-box {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .crud-form {
+        padding: 20px;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+
+    .category-info {
+        gap: 8px;
+    }
+
+    .modal {
+        padding: 24px;
+    }
+
+}

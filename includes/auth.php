@@ -44,3 +44,69 @@ function e($value)
 if (empty($_SESSION['logout_token'])) {
     $_SESSION['logout_token'] = bin2hex(random_bytes(32));
 }
+
+// ========================================
+// 1. TOKEN KEAMANAN FORMULIR (CSRF)
+// ========================================
+
+// Membuat token keamanan formulir
+function csrfToken()
+{
+    if (empty($_SESSION['csrf_token'])) {
+        $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+    }
+
+    return $_SESSION['csrf_token'];
+}
+
+// Memeriksa apakah request formulir valid
+function verifyCsrf()
+{
+    $token = $_POST['csrf_token'] ?? '';
+
+    if (
+        $_SERVER['REQUEST_METHOD'] !== 'POST' ||
+        !is_string($token) ||
+        empty($_SESSION['csrf_token']) ||
+        !hash_equals($_SESSION['csrf_token'], $token)
+    ) {
+        http_response_code(403);
+        exit('Permintaan tidak valid.');
+    }
+}
+
+
+// ========================================
+// 2. FLASH MESSAGE / NOTIFIKASI
+// ========================================
+
+// Menyimpan pesan notifikasi ke session
+function setFlash($type, $message)
+{
+    $_SESSION['flash'] = [
+        'type' => $type,
+        'message' => $message
+    ];
+}
+
+// Mengambil pesan dan menghapusnya dari session
+function getFlash()
+{
+    $flash = $_SESSION['flash'] ?? null;
+
+    unset($_SESSION['flash']);
+
+    return $flash;
+}
+
+
+// ========================================
+// 3. REDIRECT HALAMAN
+// ========================================
+
+// Mengarahkan pengguna ke halaman tertentu
+function redirect($path)
+{
+    header('Location: ' . BASE_URL . $path);
+    exit;
+}

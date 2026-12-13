@@ -27,7 +27,7 @@ $menus = [
         'label' => 'Kategori Barang',
         'icon' => 'layers',
         'url' => '/admin/kategori/index.php',
-        'ready' => false
+        'ready' => true
     ],
 
     [
