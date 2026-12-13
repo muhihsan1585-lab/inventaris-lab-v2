@@ -1910,3 +1910,429 @@ body.sidebar-collapsed .main-content {
     }
 
 }
+
+/* ========================================
+   BANNER DASHBOARD USER
+======================================== */
+
+.user-welcome {
+    background: linear-gradient(120deg, #1d4ed8, #3b82f6);
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.user-welcome span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #bfdbfe;
+    font-weight: 600;
+}
+
+.user-welcome h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.user-welcome p {
+    color: #dbeafe;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.welcome-icon {
+    padding: 20px;
+    color: #bfdbfe;
+}
+
+.welcome-icon svg {
+    width: 90px;
+    height: 90px;
+    stroke-width: 1.2;
+}
+
+
+/* ========================================
+   STATISTIK BARANG RUSAK
+======================================== */
+
+.user-stat-icon.merah {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* ========================================
+   AKSES CEPAT
+======================================== */
+
+.quick-access-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.quick-access-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+
+    text-decoration: none;
+    color: #1e293b;
+    transition: 0.2s;
+}
+
+.quick-access-card:hover {
+    background: #f8fafc;
+    border-color: #93c5fd;
+}
+
+.quick-access-card .user-stat-icon {
+    flex-shrink: 0;
+}
+
+.quick-access-card h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.quick-access-card p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.quick-access-card > svg {
+    width: 18px;
+    flex-shrink: 0;
+    margin-left: auto;
+    color: #94a3b8;
+}
+
+
+/* ========================================
+   PENGADUAN TERBARU
+======================================== */
+
+.user-recent-panel {
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   RESPONSIVE DASHBOARD USER
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .quick-access-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .user-welcome {
+        padding: 20px;
+    }
+
+    .user-welcome h2 {
+        font-size: 22px;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    .quick-access-grid {
+        padding: 15px;
+    }
+
+}
+
+/* ========================================
+   TOMBOL LAPORKAN BARANG
+======================================== */
+
+.btn-report {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-report:hover:not(:disabled) {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-primary:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   INFORMASI PENGADUAN BARANG
+======================================== */
+
+.report-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+.report-information svg {
+    width: 22px;
+    height: 22px;
+    color: #2563eb;
+    flex-shrink: 0;
+}
+
+.report-information strong {
+    font-size: 13px;
+    color: #1d4ed8;
+}
+
+.report-information p {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.7;
+    margin-top: 5px;
+}
+
+/* ========================================
+   FORM PENGADUAN USER
+======================================== */
+
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+    outline: none;
+}
+
+.form-group textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input[readonly] {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   PROFIL AKUN
+======================================== */
+
+.profile-summary {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-photo,
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    object-fit: cover;
+    border: 4px solid #e2e8f0;
+}
+
+.profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.profile-avatar svg {
+    width: 45px;
+    height: 45px;
+}
+
+.profile-identity h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.profile-identity p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+/* ========================================
+   KEAMANAN AKUN
+======================================== */
+
+.profile-security {
+    margin-top: 25px;
+}
+
+.security-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+}
+
+.security-info {
+    flex: 1;
+}
+
+.security-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.security-info p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.security-content button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   RESPONSIVE PROFIL
+======================================== */
+
+@media (max-width: 576px) {
+
+    .profile-summary {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .security-content {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .security-content .btn-secondary {
+        width: 100%;
+    }
+
+}
+
+/* ========================================
+   FOTO PROFIL NAVBAR
+======================================== */
+
+.navbar-profile-photo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+    text-decoration: none;
+    border: 2px solid #e2e8f0;
+}
+
+.navbar-profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.navbar-profile-photo svg {
+    width: 22px;
+    height: 22px;
+}
+
+.navbar-profile-photo:hover {
+    border-color: #2563eb;
+}
+
+/* ========================================
+   INPUT PASSWORD
+======================================== */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    padding: 0;
+}
+
+.password-toggle svg {
+    width: 19px;
+    height: 19px;
+}
+
+.password-toggle:hover {
+    color: #2563eb;
+}
+
+.navbar-profile-photo {
+    font-size: 16px;
+    font-weight: 600;
+}

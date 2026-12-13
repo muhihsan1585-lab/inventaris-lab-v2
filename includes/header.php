@@ -6,6 +6,7 @@ $pageTitle = $pageTitle ?? 'Dashboard';
 // Mengambil informasi pengguna dari session
 $username = $_SESSION['username'] ?? 'Pengguna';
 $role = $_SESSION['role'] ?? 'user';
+$photo = $_SESSION['photo'] ?? '';
 
 // Mengambil huruf pertama username untuk avatar
 $initial = strtoupper(substr($username, 0, 1));
@@ -28,8 +29,8 @@ $initial = strtoupper(substr($username, 0, 1));
     <link rel="stylesheet"
         href="<?= BASE_URL; ?>/assets/css/dashboard.css">
 
-    <!-- Library icon Lucide -->
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <!-- Library Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 
 </head>
 
@@ -71,10 +72,27 @@ $initial = strtoupper(substr($username, 0, 1));
                 <!-- Informasi akun pengguna -->
                 <div class="navbar-profile">
 
-                    <div class="avatar">
-                        <?= e($initial); ?>
-                    </div>
+                    <!-- Foto profil navbar -->
+                    <a href="<?= BASE_URL; ?>/profil/index.php"
+                        class="navbar-profile-photo"
+                        title="Profil Saya"
+                        aria-label="Profil Saya">
 
+                        <?php if (!empty($photo)): ?>
+
+                            <img
+                                src="<?= BASE_URL; ?>/assets/uploads/profil/<?= e(basename($photo)); ?>"
+                                alt="Foto profil">
+
+                        <?php else: ?>
+
+                            <?= e($initial); ?>
+
+                        <?php endif; ?>
+
+                    </a>
+
+                    <!-- Username dan role -->
                     <div class="profile-info">
 
                         <strong><?= e($username); ?></strong>

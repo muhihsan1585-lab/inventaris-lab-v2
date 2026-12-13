@@ -1,52 +1,97 @@
 <?php
 
-// Menentukan menu yang sedang aktif
-$activeMenu = $activeMenu ?? 'dashboard';
+// Menentukan menu berdasarkan role pengguna
+if ($_SESSION['role'] == 'admin') {
 
-// Daftar menu untuk administrator
-$menus = [
+    $menus = [
 
-    [
-        'key' => 'dashboard',
-        'label' => 'Dashboard',
-        'icon' => 'layout-dashboard',
-        'url' => '/admin/dashboard.php',
-        'ready' => true
-    ],
+        [
+            'key' => 'dashboard',
+            'label' => 'Dashboard',
+            'icon' => 'layout-dashboard',
+            'url' => '/admin/dashboard.php',
+            'ready' => true
+        ],
 
-    [
-        'key' => 'barang',
-        'label' => 'Data Inventaris',
-        'icon' => 'package',
-        'url' => '/admin/barang/index.php',
-        'ready' => true
-    ],
+        [
+            'key' => 'barang',
+            'label' => 'Data Inventaris',
+            'icon' => 'package',
+            'url' => '/admin/barang/index.php',
+            'ready' => true
+        ],
 
-    [
-        'key' => 'kategori',
-        'label' => 'Kategori Barang',
-        'icon' => 'layers',
-        'url' => '/admin/kategori/index.php',
-        'ready' => true
-    ],
+        [
+            'key' => 'kategori',
+            'label' => 'Kategori Barang',
+            'icon' => 'layers',
+            'url' => '/admin/kategori/index.php',
+            'ready' => true
+        ],
 
-    [
-        'key' => 'pengguna',
-        'label' => 'Data Pengguna',
-        'icon' => 'users',
-        'url' => '/admin/pengguna/index.php',
-        'ready' => true
-    ],
+        [
+            'key' => 'pengguna',
+            'label' => 'Data Pengguna',
+            'icon' => 'users',
+            'url' => '/admin/pengguna/index.php',
+            'ready' => true
+        ],
 
-    [
-        'key' => 'pengaduan',
-        'label' => 'Data Pengaduan',
-        'icon' => 'message-square',
-        'url' => '/admin/pengaduan/index.php',
-        'ready' => true
-    ],
+        [
+            'key' => 'pengaduan',
+            'label' => 'Data Pengaduan',
+            'icon' => 'message-square',
+            'url' => '/admin/pengaduan/index.php',
+            'ready' => true
+        ],
 
-];
+        [
+            'key' => 'profil',
+            'label' => 'Profil Saya',
+            'icon' => 'user-round',
+            'url' => '/profil/index.php',
+            'ready' => true
+        ]
+
+    ];
+} else {
+
+    $menus = [
+
+        [
+            'key' => 'dashboard',
+            'label' => 'Dashboard',
+            'icon' => 'layout-dashboard',
+            'url' => '/user/dashboard.php',
+            'ready' => true
+        ],
+
+        [
+            'key' => 'barang',
+            'label' => 'Inventaris Barang',
+            'icon' => 'package',
+            'url' => '/user/barang/index.php',
+            'ready' => true
+        ],
+
+        [
+            'key' => 'pengaduan',
+            'label' => 'Pengaduan Saya',
+            'icon' => 'message-square',
+            'url' => '/user/pengaduan/index.php',
+            'ready' => true
+        ],
+
+        [
+            'key' => 'profil',
+            'label' => 'Profil Saya',
+            'icon' => 'user-round',
+            'url' => '/profil/index.php',
+            'ready' => true
+        ]
+
+    ];
+}
 
 ?>
 
