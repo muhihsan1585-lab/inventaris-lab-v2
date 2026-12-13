@@ -1493,3 +1493,420 @@ body.sidebar-collapsed .main-content {
     }
 
 }
+
+/* ========================================
+   STATISTIK PENGGUNA
+======================================== */
+
+.user-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.user-stat-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.user-stat-card p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.user-stat-card h2 {
+    font-size: 28px;
+    color: #1e293b;
+}
+
+.user-stat-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-stat-icon.biru {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.user-stat-icon.ungu {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.user-stat-icon.hijau {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+
+/* ========================================
+   INFORMASI PENGGUNA
+======================================== */
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-photo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-avatar svg {
+    width: 20px;
+    height: 20px;
+}
+
+.current-account {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+
+/* ========================================
+   ROLE PENGGUNA
+======================================== */
+
+.role-label {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.role-label.admin {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.role-label.user {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* ========================================
+   TOMBOL AKSI NONAKTIF
+======================================== */
+
+.btn-icon:disabled {
+    background: #f1f5f9;
+    color: #cbd5e1;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .user-stat-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+}
+
+/* ========================================
+   EDIT ROLE PENGGUNA
+======================================== */
+
+.edit-user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.edit-user-photo {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.edit-user-avatar {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #2563eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.edit-user-avatar svg {
+    width: 35px;
+    height: 35px;
+}
+
+.edit-user-profile h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.edit-user-profile small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Input yang tidak dapat diubah */
+.form-group input[readonly] {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   INFORMASI HAK AKSES
+======================================== */
+
+.role-information {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.role-description {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+}
+
+.role-description + .role-description {
+    border-top: 1px solid #e2e8f0;
+}
+
+.role-description strong {
+    font-size: 14px;
+}
+
+.role-description p {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.role-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.role-icon.admin {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.role-icon.user {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* ========================================
+   STATISTIK PENGADUAN
+======================================== */
+
+.complaint-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.user-stat-icon.kuning {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+
+/* ========================================
+   FILTER PENGADUAN
+======================================== */
+
+.complaint-filter {
+    flex-wrap: wrap;
+}
+
+.filter-status {
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    color: #475569;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   ISI PENGADUAN
+======================================== */
+
+.complaint-text {
+    max-width: 220px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   STATUS PENGADUAN
+======================================== */
+
+.complaint-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.complaint-status.menunggu {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.complaint-status.diproses {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.complaint-status.selesai {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .complaint-stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .complaint-stat-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .complaint-filter {
+        width: 100%;
+    }
+
+    .filter-status {
+        width: 100%;
+    }
+
+}
+
+/* ========================================
+   DETAIL PENGADUAN
+======================================== */
+
+.complaint-detail {
+    padding: 25px;
+}
+
+.complaint-message {
+    margin-top: 25px;
+}
+
+.complaint-message h4 {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #1e293b;
+}
+
+.complaint-message-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #475569;
+    overflow-wrap: anywhere;
+    min-height: 100px;
+}
+
+
+/* ========================================
+   PANEL UPDATE STATUS
+======================================== */
+
+.complaint-update-panel {
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .complaint-detail {
+        padding: 15px;
+    }
+
+    .complaint-message-box {
+        padding: 15px;
+    }
+
+}

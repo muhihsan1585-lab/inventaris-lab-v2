@@ -35,16 +35,16 @@ $menus = [
         'label' => 'Data Pengguna',
         'icon' => 'users',
         'url' => '/admin/pengguna/index.php',
-        'ready' => false
+        'ready' => true
     ],
 
     [
         'key' => 'pengaduan',
-        'label' => 'Pengaduan',
-        'icon' => 'message-square-warning',
+        'label' => 'Data Pengaduan',
+        'icon' => 'message-square',
         'url' => '/admin/pengaduan/index.php',
-        'ready' => false
-    ]
+        'ready' => true
+    ],
 
 ];
 
